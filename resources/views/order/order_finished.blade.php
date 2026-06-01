@@ -49,7 +49,7 @@
 
                     <div class="flex flex-col gap-4">
                         <a href="{{route('front.index')}}" class="rounded-full py-4 px-8 text-center w-full bg-[#3B82F6] font-bold hover:bg-[#2563EB] hover:shadow-lg hover:shadow-[#3B82F6]/40 transition-all duration-300 active:scale-95">
-                            Order More Sneakers
+                            Order More Paket
                         </a>
                         <a href="{{route('front.check_booking')}}" class="rounded-full py-4 px-8 text-center w-full bg-[#090917] font-bold text-white hover:bg-black transition-all duration-300 active:scale-95">
                             View Booking Details
